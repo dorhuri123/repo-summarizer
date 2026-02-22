@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.github.com)",
+      "WebFetch(domain:docs.tokenfactory.nebius.com)",
+      "WebFetch(domain:nebius.com)",
+      "WebFetch(domain:studio.nebius.com)",
+      "WebFetch(domain:tokenfactory.nebius.com)",
+      "WebFetch(domain:mastra.ai)",
+      "WebFetch(domain:github.com)",
+      "Bash(uv init:*)",
+      "Bash(uv add:*)",
+      "Bash(uv run python:*)",
+      "Bash(NEBIUS_API_KEY=test uv run python:*)",
+      "Bash(uv run pytest:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(curl:*)",
+      "Bash(python3:*)"
+    ]
+  }
+}
